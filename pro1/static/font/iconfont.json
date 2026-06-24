@@ -1,0 +1,65 @@
+{
+  "id": "4979235",
+  "name": "0719",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "7790997",
+      "name": "居家",
+      "font_class": "jujia",
+      "unicode": "e7e9",
+      "unicode_decimal": 59369
+    },
+    {
+      "icon_id": "12240038",
+      "name": "会员",
+      "font_class": "huiyuan1",
+      "unicode": "e6c6",
+      "unicode_decimal": 59078
+    },
+    {
+      "icon_id": "1272720",
+      "name": "更多",
+      "font_class": "more-br",
+      "unicode": "e649",
+      "unicode_decimal": 58953
+    },
+    {
+      "icon_id": "3875041",
+      "name": "会员",
+      "font_class": "huiyuan",
+      "unicode": "e60e",
+      "unicode_decimal": 58894
+    },
+    {
+      "icon_id": "5387705",
+      "name": "服务",
+      "font_class": "fuwu",
+      "unicode": "eb36",
+      "unicode_decimal": 60214
+    },
+    {
+      "icon_id": "577384",
+      "name": "信息",
+      "font_class": "xinxi",
+      "unicode": "e763",
+      "unicode_decimal": 59235
+    },
+    {
+      "icon_id": "2076190",
+      "name": "搜索",
+      "font_class": "sousuo",
+      "unicode": "e86e",
+      "unicode_decimal": 59502
+    },
+    {
+      "icon_id": "2675006",
+      "name": "扫一扫",
+      "font_class": "saoyisao",
+      "unicode": "e62e",
+      "unicode_decimal": 58926
+    }
+  ]
+}

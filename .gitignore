@@ -1,0 +1,6 @@
+# 依赖目录
+pro1/node_modules/
+pro1/unpackage/
+# 其他临时文件
+.DS_Store
+*.log
